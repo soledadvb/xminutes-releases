@@ -1,12 +1,12 @@
 {
-  "versionCode": 26,
+  "versionCode": 33,
   "versionName": "0.2.0",
-  "notes": "v0.2.0：松青山水界面、五入口导航、文字速记与国内镜像直连更新（保留时间扭蛋机切换，移除会员限制，名称沿用我有X分钟）",
-  "size": 7372369,
-  "sha256": "4dbc0f5864d5af12ce68b7bec872a343e8ecb679d2007f6f56ecccde201ad691",
+  "notes": "新增应用内阅读器（默认 App 内直接打开链接，支持写笔记/看完了/外部打开）+ 图文离线快照与本机阅读（支持缺图重试、后台自动存、离线空间管理与个性化估时）",
+  "size": 7834291,
+  "sha256": "b92de4462a07e1f73b822bfdb9a8404b85c08367698887890596e12bf37f36fd",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/soledadvb/xminutes-releases/releases/download/v0.2.0-build.26/XMinutes-v0.2.0-build.26.apk",
-    "https://ghfast.top/https://github.com/soledadvb/xminutes-releases/releases/download/v0.2.0-build.26/XMinutes-v0.2.0-build.26.apk",
-    "https://github.com/soledadvb/xminutes-releases/releases/download/v0.2.0-build.26/XMinutes-v0.2.0-build.26.apk"
+    "https://gh-proxy.com/https://github.com/soledadvb/xminutes-releases/releases/download/v0.2.0-build.33/XMinutes-v0.2.0-build.33.apk",
+    "https://ghfast.top/https://github.com/soledadvb/xminutes-releases/releases/download/v0.2.0-build.33/XMinutes-v0.2.0-build.33.apk",
+    "https://github.com/soledadvb/xminutes-releases/releases/download/v0.2.0-build.33/XMinutes-v0.2.0-build.33.apk"
   ]
 }

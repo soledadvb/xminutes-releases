@@ -1,12 +1,12 @@
 {
-  "versionCode": 33,
-  "versionName": "0.2.0",
-  "notes": "新增应用内阅读器（默认 App 内直接打开链接，支持写笔记/看完了/外部打开）+ 图文离线快照与本机阅读（支持缺图重试、后台自动存、离线空间管理与个性化估时）",
-  "size": 7834291,
-  "sha256": "b92de4462a07e1f73b822bfdb9a8404b85c08367698887890596e12bf37f36fd",
+  "versionCode": 46,
+  "versionName": "0.3.3",
+  "notes": "XMinutes 0.3.3：收藏夹和标签、全文搜索、摘录，阅读计时进通知栏\n\n- 收藏可以放进收藏夹、打多个标签，支持批量移动和加标签，在「管理」里改名、合并、删除\n- 搜索能搜到离线正文和笔记，结果里显示命中的那段话\n- 在线阅读时选中文字，菜单里点「摘录」，存成一条带原话的笔记\n- 收藏库可切换成两列大封面的画廊视图\n- 阅读计时挪到系统下拉通知栏，显示读到百分之几、约剩几分钟，不再占阅读页面\n- 离线保存时，格式不支持、太大或原站拒绝的图片不再反复提示「未保存」\n- 推荐：刚出现过没点开的先往后放，卡片上写着推荐理由；阅读记录里能看到推荐命中率\n- 首页偶尔翻出一条旧笔记给你回顾；详情页链接默认收起；卡片按下有回弹，加载时有占位\n- 本版数据库升级，旧收藏、笔记和备份都保留\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+  "size": 8170092,
+  "sha256": "2a99428bc25091dd3c94f34453b0c24cb96800a788c469dfcdcae48488afa498",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/soledadvb/xminutes-releases/releases/download/v0.2.0-build.33/XMinutes-v0.2.0-build.33.apk",
-    "https://ghfast.top/https://github.com/soledadvb/xminutes-releases/releases/download/v0.2.0-build.33/XMinutes-v0.2.0-build.33.apk",
-    "https://github.com/soledadvb/xminutes-releases/releases/download/v0.2.0-build.33/XMinutes-v0.2.0-build.33.apk"
+    "https://gh-proxy.com/https://github.com/soledadvb/xminutes-releases/releases/download/v0.3.3-build.46/XMinutes-v0.3.3-build.46.apk",
+    "https://ghfast.top/https://github.com/soledadvb/xminutes-releases/releases/download/v0.3.3-build.46/XMinutes-v0.3.3-build.46.apk",
+    "https://github.com/soledadvb/xminutes-releases/releases/download/v0.3.3-build.46/XMinutes-v0.3.3-build.46.apk"
   ]
 }
